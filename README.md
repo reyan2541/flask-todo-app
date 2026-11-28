@@ -39,8 +39,8 @@ Python · Flask 3 · Flask-SQLAlchemy · SQLAlchemy 2 · SQLite · Jinja2
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/reyan2541/Flask-Todo.git
-cd Flask-Todo
+git clone https://github.com/reyan2541/flask-todo-app.git
+cd flask-todo-app
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
@@ -68,7 +68,7 @@ python app.py
 ## 🗂️ Project Structure
 
 ```
-Flask-Todo/
+flask-todo-app/
 ├── app.py             # Flask app, Todo model and routes
 ├── templates/         # base.html, index.html, update.html
 ├── static/            # CSS
